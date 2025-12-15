@@ -1,0 +1,6 @@
+Image,Name,Description
+,Speed,"Speed is separate from player speed. This speed only influences Attack Frequency. The displayed speed is applied as a modifier to the weapon's base speed, which varies by weapon type."
+,Defense,Defense is a statistic that affects how much damage the player takes.
+,Weight,The Weight of a weapon affects how far an enemy will be knocked back.
+,Crit. Chance,The Crit. Chance of a weapon affects the likelihood to perform a critical strike with increased damage.
+,Crit. Power,"When you hit a critical strike, this statistic will add additional damage to your enemy."
