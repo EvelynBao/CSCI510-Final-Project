@@ -1,7 +1,6 @@
 # Stardew Valley Weapon Analysis
 - Ruyi Bao  
-- ruyibao@usc.edu  
-- 8771920501  
+
 
 ### Creating a virtual environment.
 python3 -m venv venv
